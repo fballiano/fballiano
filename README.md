@@ -1,34 +1,83 @@
-<p align=center>
-  <img height=165 src="https://github-readme-stats.vercel.app/api?username=fballiano&theme=dark&show_icons=true" />
-  <img height=165 src="https://github-profile-trophy.vercel.app/?username=fballiano&column=5&theme=alduin" />
+### Hi, I am Fabrizio 👋
+
+25+ years in IT. Ecommerce engineer, consultant, conference speaker and open source activist.<br />
+Founder of [Maho](https://mahocommerce.com), CTO at [Systemio](https://systemio.ai). I live in Spain.
+
+[Website](https://fabrizioballiano.com) · [LinkedIn](https://linkedin.com/in/fabrizioballiano) · [X](https://x.com/fballiano) · [Email](mailto:fabrizio@fabrizioballiano.com)
+
+---
+
+<p align="center">
+  <a href="https://mahocommerce.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://mahocommerce.com/assets/maho-logo-white.svg" />
+      <img src="https://mahocommerce.com/assets/maho-logo.svg" alt="Maho" width="300" />
+    </picture>
+  </a>
 </p>
 
-<table align=center><tr><td align=center>
-<strong>If you find my work valuable, please consider sponsoring</strong><br />
-<a href="https://github.com/sponsors/fballiano" target=_blank title="Sponsor me on GitHub"><img src="https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#white" alt="Sponsor me on GitHub" /></a>
-<a href="https://www.buymeacoffee.com/fballiano" target=_blank title="Buy me a coffee"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" /></a>
-<a href="https://www.paypal.com/paypalme/fabrizioballiano" target=_blank title="Donate via PayPal"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" /></a>
-</td></tr></table>
+<p align="center"><strong>The modern open source ecommerce platform, on-prem.</strong><br />
+Backed by <a href="https://nlnet.nl">NLnet</a> and the European Commission.</p>
 
-## My Magento1/OpenMage modules:
-- [Orphan images cleaner](https://github.com/fballiano/magento1-image-cleaner)
-- [Autodelete product images](https://github.com/fballiano/magento-autodelete-product-images)
-- [CloudFlare Turnstile](https://github.com/fballiano/openmage-cloudflare-turnstile)
-- [CSS/JS versioning based on last git commit hash (or timestamp failback)](https://github.com/fballiano/openmage-cssjs-versioning)
-- [Defer Javascripts](https://github.com/fballiano/openmage-defer-javascripts)
-- [devenv.sh environment for OpenMage development](https://github.com/fballiano/openmage-devenv)
-- [Empty categories hider](https://github.com/fballiano/magento-hide-empty-categories)
-- [Cache regeneration lock](https://github.com/fballiano/magento-cache-regeneration-lock)
-- [Full catalog translate via Google Translate or others](https://github.com/fballiano/magento-full-catalog-translate)
-- [Recently viewed products support for Varnish/Turpentine](https://github.com/fballiano/magento-turpentine-recently-viewed)
-- [Default category sort order direction](https://github.com/fballiano/openmage-category-sort-direction)
+- **Modern stack:** PHP 8.5+, Symfony, Doctrine DBAL, Laminas and 100% vanilla JavaScript.
+- **Drop-in for Magento 1:** your Magento 1 and OpenMage projects move with full compatibility.
+- **Enterprise features included:** email marketing automation, customer segmentation, dynamic categories, passkeys and 2FA.
+- **Complete toolchain:** Composer and PHPStan plugins, language packs, and IDE extensions for PhpStorm, VS Code and Zed.
 
-## My Magento2 projects:
-- [devenv.sh environment for Magento2 development](https://github.com/fballiano/magento2-devenv)
-- [Defer Javascripts](https://github.com/fballiano/magento2-defer-javascripts)
-- [Default category sort order direction](https://github.com/fballiano/magento2-category-sort-direction)
-- [Docker Magento2: Cluster ready Magento2 + Varnish 7 + PHP 8.1 + Redis 6.2 + Elasticsearch 7.17 + SSL infrastructure](https://github.com/fballiano/docker-magento2)
+<p align="center">
+  <a href="https://github.com/MahoCommerce/maho"><img src="https://img.shields.io/github/stars/MahoCommerce/maho?style=for-the-badge&logo=github&label=Star%20Maho&color=d7df22&labelColor=1B1F23" alt="Star Maho on GitHub" /></a>
+  <a href="https://demo.mahocommerce.com"><img src="https://img.shields.io/badge/Live_demo-1B1F23?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://discord.gg/dWgcVUFTrS"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Maho Discord" /></a>
+</p>
 
-## Others:
-- [Magento utilities for HomeBrew](https://github.com/fballiano/homebrew-mageutils)
-- [Bridge class to replicate Zend_Db in Zend Framework 2](https://github.com/fballiano/zfbridge)
+---
+
+## Mac apps
+
+Small, native, free and open source (MIT) apps for macOS.
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/shellyard"><img src="https://github.com/fballiano/shellyard/raw/main/Docs/icon.png" width="80" alt="Shellyard" /><br /><b>Shellyard</b></a><br />
+<sub>SSH connection manager on the Ghostty terminal engine</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/clipyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/clipyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/clipyard/raw/main/Docs/icon-light.png" width="80" alt="Clipyard" /></picture><br /><b>Clipyard</b></a><br />
+<sub>Clipboard history and clipboard cleaner</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/deskyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/deskyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/deskyard/raw/main/Docs/icon-light.png" width="80" alt="Deskyard" /></picture><br /><b>Deskyard</b></a><br />
+<sub>Menu bar switches and window management</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/timeyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/timeyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/timeyard/raw/main/Docs/icon-light.png" width="80" alt="Timeyard" /></picture><br /><b>Timeyard</b></a><br />
+<sub>Menu bar stopwatch with tagged sessions</sub>
+</td>
+</tr>
+</table>
+
+Install them all from my [Homebrew tap](https://github.com/fballiano/homebrew-tap):
+
+```sh
+brew tap fballiano/tap
+brew trust --tap fballiano/tap
+brew install --cask shellyard clipyard deskyard timeyard
+```
+
+---
+
+## Other projects
+
+Magento 1 and OpenMage modules, Magento 2 modules, Docker stacks, Android TV apps and more.
+
+👉 **[See all my repositories](https://github.com/fballiano?tab=repositories&type=source&sort=stargazers)**
+
+---
+
+<p align="center">
+<sub>If you find my work valuable, please consider sponsoring it.</sub><br />
+<a href="https://github.com/sponsors/fballiano"><img src="https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=white" alt="Sponsor me on GitHub" /></a>
+<a href="https://www.buymeacoffee.com/fballiano"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" /></a>
+<a href="https://www.paypal.com/paypalme/fabrizioballiano"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" /></a>
+</p>
