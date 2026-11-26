@@ -39,30 +39,36 @@ Small, native, free and open source apps.
 <table>
 <tr>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/shellyard"><img src="https://github.com/fballiano/shellyard/raw/main/Docs/icon.png" width="80" alt="Shellyard" /><br /><b>Shellyard</b></a><br />
-<sub>SSH connection manager on the Ghostty terminal engine</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
+<p><a href="https://github.com/fballiano/shellyard"><img src="https://github.com/fballiano/shellyard/raw/main/Docs/icon.png" width="80" alt="Shellyard" /><br /><b>Shellyard</b></a><br />
+<sub>SSH connection manager on the Ghostty terminal engine</sub></p>
+<p><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" /></p>
 </td>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/clipyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/clipyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/clipyard/raw/main/Docs/icon-light.png" width="80" alt="Clipyard" /></picture><br /><b>Clipyard</b></a><br />
-<sub>Clipboard history and clipboard cleaner</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
+<p><a href="https://github.com/fballiano/clipyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/clipyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/clipyard/raw/main/Docs/icon-light.png" width="80" alt="Clipyard" /></picture><br /><b>Clipyard</b></a><br />
+<sub>Clipboard history and clipboard cleaner</sub></p>
+<p><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" /></p>
 </td>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/deskyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/deskyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/deskyard/raw/main/Docs/icon-light.png" width="80" alt="Deskyard" /></picture><br /><b>Deskyard</b></a><br />
-<sub>Menu bar switches and window management</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
+<p><a href="https://github.com/fballiano/deskyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/deskyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/deskyard/raw/main/Docs/icon-light.png" width="80" alt="Deskyard" /></picture><br /><b>Deskyard</b></a><br />
+<sub>Menu bar switches and window management</sub></p>
+<p><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" /></p>
 </td>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/timeyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/timeyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/timeyard/raw/main/Docs/icon-light.png" width="80" alt="Timeyard" /></picture><br /><b>Timeyard</b></a><br />
-<sub>Menu bar stopwatch with tagged sessions</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
+<p><a href="https://github.com/fballiano/timeyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/timeyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/timeyard/raw/main/Docs/icon-light.png" width="80" alt="Timeyard" /></picture><br /><b>Timeyard</b></a><br />
+<sub>Menu bar stopwatch with tagged sessions</sub></p>
+<p><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" /></p>
 </td>
 </tr>
 <tr>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/drivecraft"><img src="https://github.com/fballiano/drivecraft/raw/main/docs/icon.png" width="80" alt="DriveCraft" /><br /><b>DriveCraft</b></a><br />
-<sub>Sync for OneDrive, Dropbox, Box and more, built on rclone</sub><br /><img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-30363D?style=flat-square" alt="macOS, Windows and Linux" />
+<p><a href="https://github.com/fballiano/drivecraft"><img src="https://github.com/fballiano/drivecraft/raw/main/docs/icon.png" width="80" alt="DriveCraft" /><br /><b>DriveCraft</b></a><br />
+<sub>Sync for OneDrive, Dropbox, Box and more, built on rclone</sub></p>
+<p><img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-30363D?style=flat-square" alt="macOS, Windows and Linux" /></p>
 </td>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/fballiano/quiethome"><img src="https://github.com/fballiano/quiethome/raw/main/docs/images/logo.svg" width="80" alt="QuietHome" /><br /><b>QuietHome</b></a><br />
-<sub>A quiet, native home screen for the TV remote</sub><br /><img src="https://img.shields.io/badge/Android%20TV-30363D?style=flat-square" alt="Android TV" />
+<p><a href="https://github.com/fballiano/quiethome"><img src="https://github.com/fballiano/quiethome/raw/main/docs/images/logo.svg" width="80" alt="QuietHome" /><br /><b>QuietHome</b></a><br />
+<sub>A quiet, native home screen for the TV remote</sub></p>
+<p><img src="https://img.shields.io/badge/Android%20TV-30363D?style=flat-square" alt="Android TV" /></p>
 </td>
 </tr>
 </table>
