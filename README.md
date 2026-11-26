@@ -67,9 +67,32 @@ brew install --cask shellyard clipyard deskyard timeyard
 
 ---
 
+## More apps
+
+Free and open source apps for more platforms.
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/fballiano/drivecraft"><img src="https://github.com/fballiano/drivecraft/raw/main/docs/icon.png" width="80" alt="DriveCraft" /><br /><b>DriveCraft</b></a><br />
+<sub>Sync for OneDrive, Dropbox, Box and more, built on rclone</sub><br />
+<sub><b>macOS · Windows · Linux</b></sub><br /><br />
+<a href="https://github.com/fballiano/drivecraft/releases/latest">Download</a> · <code>brew install --cask drivecraft</code>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/fballiano/quiethome"><img src="https://github.com/fballiano/quiethome/raw/main/docs/images/logo.svg" width="80" alt="QuietHome" /><br /><b>QuietHome</b></a><br />
+<sub>A quiet, native home screen for the TV remote</sub><br />
+<sub><b>Android TV · Google TV</b></sub><br /><br />
+<a href="https://play.google.com/store/apps/details?id=io.github.fballiano.quiethome">Google Play</a> · <a href="https://github.com/fballiano/quiethome/releases/latest">Download the APK</a>
+</td>
+</tr>
+</table>
+
+---
+
 ## Other projects
 
-Magento 1 and OpenMage modules, Magento 2 modules, Docker stacks, Android TV apps and more.
+Magento 1 and OpenMage modules, Magento 2 modules, Docker stacks and more.
 
 👉 **[See all my repositories](https://github.com/fballiano?tab=repositories&type=source&sort=stargazers)**
 
