@@ -32,61 +32,50 @@ Backed by <a href="https://nlnet.nl">NLnet</a> and the European Commission.</p>
 
 ---
 
-## Mac apps
+## Apps
 
-Small, native, free and open source (MIT) apps for macOS.
+Small, native, free and open source apps.
 
 <table>
 <tr>
 <td align="center" width="25%" valign="top">
 <a href="https://github.com/fballiano/shellyard"><img src="https://github.com/fballiano/shellyard/raw/main/Docs/icon.png" width="80" alt="Shellyard" /><br /><b>Shellyard</b></a><br />
-<sub>SSH connection manager on the Ghostty terminal engine</sub>
+<sub>SSH connection manager on the Ghostty terminal engine</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
 </td>
 <td align="center" width="25%" valign="top">
 <a href="https://github.com/fballiano/clipyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/clipyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/clipyard/raw/main/Docs/icon-light.png" width="80" alt="Clipyard" /></picture><br /><b>Clipyard</b></a><br />
-<sub>Clipboard history and clipboard cleaner</sub>
+<sub>Clipboard history and clipboard cleaner</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
 </td>
 <td align="center" width="25%" valign="top">
 <a href="https://github.com/fballiano/deskyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/deskyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/deskyard/raw/main/Docs/icon-light.png" width="80" alt="Deskyard" /></picture><br /><b>Deskyard</b></a><br />
-<sub>Menu bar switches and window management</sub>
+<sub>Menu bar switches and window management</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
 </td>
 <td align="center" width="25%" valign="top">
 <a href="https://github.com/fballiano/timeyard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/fballiano/timeyard/raw/main/Docs/icon-dark.png" /><img src="https://github.com/fballiano/timeyard/raw/main/Docs/icon-light.png" width="80" alt="Timeyard" /></picture><br /><b>Timeyard</b></a><br />
-<sub>Menu bar stopwatch with tagged sessions</sub>
+<sub>Menu bar stopwatch with tagged sessions</sub><br /><img src="https://img.shields.io/badge/macOS-30363D?style=flat-square" alt="macOS" />
+</td>
+</tr>
+<tr>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/drivecraft"><img src="https://github.com/fballiano/drivecraft/raw/main/docs/icon.png" width="80" alt="DriveCraft" /><br /><b>DriveCraft</b></a><br />
+<sub>Sync for OneDrive, Dropbox, Box and more, built on rclone</sub><br /><img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-30363D?style=flat-square" alt="macOS, Windows and Linux" />
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/fballiano/quiethome"><img src="https://github.com/fballiano/quiethome/raw/main/docs/images/logo.svg" width="80" alt="QuietHome" /><br /><b>QuietHome</b></a><br />
+<sub>A quiet, native home screen for the TV remote</sub><br /><img src="https://img.shields.io/badge/Android%20TV-30363D?style=flat-square" alt="Android TV" />
 </td>
 </tr>
 </table>
 
-Install them all from my [Homebrew tap](https://github.com/fballiano/homebrew-tap):
+Install the macOS apps from my [Homebrew tap](https://github.com/fballiano/homebrew-tap):
 
 ```sh
 brew tap fballiano/tap
 brew trust --tap fballiano/tap
-brew install --cask shellyard clipyard deskyard timeyard
+brew install --cask shellyard clipyard deskyard timeyard drivecraft
 ```
 
----
-
-## More apps
-
-Free and open source apps for more platforms.
-
-<table>
-<tr>
-<td align="center" width="50%" valign="top">
-<a href="https://github.com/fballiano/drivecraft"><img src="https://github.com/fballiano/drivecraft/raw/main/docs/icon.png" width="80" alt="DriveCraft" /><br /><b>DriveCraft</b></a><br />
-<sub>Sync for OneDrive, Dropbox, Box and more, built on rclone</sub><br />
-<sub><b>macOS · Windows · Linux</b></sub><br /><br />
-<a href="https://github.com/fballiano/drivecraft/releases/latest">Download</a> · <code>brew install --cask drivecraft</code>
-</td>
-<td align="center" width="50%" valign="top">
-<a href="https://github.com/fballiano/quiethome"><img src="https://github.com/fballiano/quiethome/raw/main/docs/images/logo.svg" width="80" alt="QuietHome" /><br /><b>QuietHome</b></a><br />
-<sub>A quiet, native home screen for the TV remote</sub><br />
-<sub><b>Android TV · Google TV</b></sub><br /><br />
-<a href="https://play.google.com/store/apps/details?id=io.github.fballiano.quiethome">Google Play</a> · <a href="https://github.com/fballiano/quiethome/releases/latest">Download the APK</a>
-</td>
-</tr>
-</table>
+Get QuietHome on [Google Play](https://play.google.com/store/apps/details?id=io.github.fballiano.quiethome) or from [GitHub](https://github.com/fballiano/quiethome/releases/latest). Get DriveCraft for Windows and Linux from [GitHub](https://github.com/fballiano/drivecraft/releases/latest).
 
 ---
 
